@@ -78,7 +78,7 @@ Abre `http://localhost:5173`. El selector de dispositivo usa `sensor_id`, que po
 ### 3. ESP32
 
 1. Copia `esp32/secrets.example.h` a `esp32/secrets.h`.
-2. Completa en `secrets.h` tu red Wi-Fi, la dirección de tu API y la clave del sensor.
+2. Completa en `secrets.h` tu red Wi-Fi, la base de la API (por ejemplo `http://IP_DEL_MAC:8000`, sin `/api` al final) y la clave del sensor.
 3. Abre el sketch en el Arduino IDE y cárgalo en el ESP32.
 
 El archivo `secrets.h` no se incluye en el repositorio, porque contiene credenciales.
