@@ -1,0 +1,7 @@
+secrets.h
+.env
+.venv/
+__pycache__/
+node_modules/
+dist/
+*.bak*
